@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Empire 🐾</title>
+  <style>
+    body {
+      background: #fff0dc;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #70472e;
+      padding: 30px;
+    }
+
+    .game {
+      background: white;
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    button {
+      background: #f4b6a6;
+      border: none;
+      padding: 14px 25px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 17px;
+      margin: 8px;
+    }
+
+    button:hover {
+      background: #ee9c8a;
+    }
+  </style>
+</head>
+<body>
+  <div class="game">
+    <h1>🐾 PET EMPIRE 🐾</h1>
+    <h2>Welcome to your Pet Shop!</h2>
+
+    <h3>🪙 Coins: <span id="coins">0</span></h3>
+
+    <h2>🐶 Your First Puppy</h2>
+    <p>Your pet shop adventure starts here!</p>
+
+    <button onclick="earnCoins()">Collect Coins!</button>
+  </div>
+
+  <script>
+    let coins = 0;
+
+    function earnCoins() {
+      coins += 10;
+      document.getElementById("coins").textContent = coins;
+    }
+  </script>
+</body>
+</html>
